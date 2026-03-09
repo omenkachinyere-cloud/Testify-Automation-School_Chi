@@ -1,2 +1,2 @@
-# Testtify-Automation-School_Chi
+# Testify-Automation-School_Chi
 For tasks submission
